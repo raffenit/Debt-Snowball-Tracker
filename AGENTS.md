@@ -4,6 +4,12 @@ Home Assistant custom Lovelace card (vanilla JS ES modules, esbuild bundle,
 `node:test` unit tests). Source lives in `src/`, output in
 `dist/debt-snowball-card.js`.
 
+## Finding code
+
+1. [docs/CODE-MAP.md](./docs/CODE-MAP.md) — `src/core/` vs `src/app/` and export names.
+2. [docs/playbooks/](./docs/playbooks/README.md) — archive, persistence, release.
+3. Ripgrep the symbol; do not use persisted line numbers ([navigation.md](../../.devin/rules/navigation.md)).
+
 ## Commands
 
 - `npm test` — full test suite (node:test)
