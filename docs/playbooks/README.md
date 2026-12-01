@@ -1,5 +1,7 @@
 # Playbooks
 
+APPLY-phase task guides — invoked while executing a plan (PAUL loop: workspace `.agents/rules/paul-loop.md`).
+
 | File | Use when |
 | --- | --- |
 | [archive-and-live-state.md](./archive-and-live-state.md) | Archive month view, `saveArchiveEdit`, blocking mutations |
