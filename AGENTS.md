@@ -112,3 +112,9 @@ actionable options:
 
 The windfall bar is now visible even when the simulation is invalid — that's
 exactly when the tool is most useful.
+
+## Agent rules
+
+Project rules live in `.agents/rules/` (canonical) with symlinks in `.devin/rules/`, `.cursor/rules/`, and `.cline/rules/` — edit only `.agents/rules/`. Workspace-global rules are in the parent `Projects/.agents/rules/`.
+
+Project workflows (dual implementation, data migrations, HACS deploy, project standards/refactors) live in `docs/workflows/`; playbooks in `docs/playbooks/`.
