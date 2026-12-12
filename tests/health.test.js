@@ -2,7 +2,7 @@
 // (stored config, file import, server restore). Tests pin the repair rules,
 // the issue metadata the UI discloses, and fatal conditions.
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert';
 import { sanitizeData, countRepairs, FIELD_SPECS } from '../src/core/health.js';
 

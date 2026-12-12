@@ -2,7 +2,7 @@
 // Keeps the headline totals tied to the full cash-flow event stream rather
 // than to any one tab or expense source.
 
-import { describe, test } from 'node:test';
+import { describe, test } from 'vitest';
 import assert from 'node:assert/strict';
 import { lowestCashFlowBalance, summarizeCashFlowEvents } from '../src/core/cash-flow.js';
 

@@ -12,7 +12,7 @@
 //
 // Run with: node --test tests/backups.test.js
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert/strict';
 import {
     pickBackupSlot,

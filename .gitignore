@@ -21,3 +21,7 @@ res/*.json
 res/*.pdf
 *.backup
 *.bak
+
+# Mutation testing artifacts
+.stryker-tmp/
+reports/

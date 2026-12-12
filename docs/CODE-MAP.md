@@ -10,7 +10,7 @@ Bundle entry: `src/app/card.js` → `DebtSnowballCard`. Output: `dist/debt-snowb
 | --- | --- | --- |
 | Pure logic (unit tested) | `src/core/` | Simulation, sanitize, backups, budgets, dates |
 | HA / DOM panel | `src/app/` | Render, storage, events, modals, template |
-| Tests | `tests/*.test.js` | `node:test` — mirror `src/core/` coverage |
+| Tests | `tests/*.test.js` | `vitest` — mirror `src/core/` coverage |
 | Panel shell | `src/app/template.js` | `PANEL_HTML`, `PANEL_CSS` |
 | Version strings | `src/app/header.js` | `PANEL_VERSION`, `PANEL_BUILD_DATE` |
 
@@ -58,7 +58,9 @@ Bundle entry: `src/app/card.js` → `DebtSnowballCard`. Output: `dist/debt-snowb
 | `tests/app.test.js`, `app.extended.test.js` | Integration-style app behavior |
 | `tests/build.test.js` | Bundle exists after build |
 
-Run: `npm test`. Single suite: `node --test tests/<name>.test.js`.
+Run: `npm test`. Single suite: `npx vitest run tests/<name>.test.js`.
+Mutation testing: `npm run test:mutation` (Stryker, `src/core/` only — report
+in `reports/mutation/mutation.html`).
 
 ## Maintenance
 

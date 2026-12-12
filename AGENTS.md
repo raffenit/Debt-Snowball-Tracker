@@ -1,7 +1,7 @@
 # Debt Snowball Tracker — Project Rules
 
 Home Assistant custom Lovelace card (vanilla JS ES modules, esbuild bundle,
-`node:test` unit tests). Source lives in `src/`, output in
+vitest unit tests). Source lives in `src/`, output in
 `dist/debt-snowball-card.js`.
 
 ## Finding code
@@ -12,10 +12,12 @@ Home Assistant custom Lovelace card (vanilla JS ES modules, esbuild bundle,
 
 ## Commands
 
-- `npm test` — full test suite (node:test)
+- `npm test` — full test suite (vitest run)
+- `npm run test:mutation` — Stryker mutation testing over `src/core/`
+  (report → `reports/mutation/mutation.html`)
 - `npm run build` — rebuild `dist/debt-snowball-card.js` (required after any
   src change; `tests/build.test.js` verifies the bundle)
-- `node --test tests/<file>.test.js` — run a single suite
+- `npx vitest run tests/<file>.test.js` — run a single suite
 - `npm run release` — tests → build → tag → GitHub release. Bump the version
   in BOTH `package.json` and `PANEL_VERSION`/`PANEL_BUILD_DATE` in
   `src/app/header.js` first (never `npm version`); see
@@ -112,3 +114,9 @@ actionable options:
 
 The windfall bar is now visible even when the simulation is invalid — that's
 exactly when the tool is most useful.
+
+## Agent rules
+
+Project rules live in `.agents/rules/` (canonical) with symlinks in `.devin/rules/`, `.cursor/rules/`, and `.cline/rules/` — edit only `.agents/rules/`. Workspace-global rules are in the parent `Projects/.agents/rules/`.
+
+Project workflows (dual implementation, data migrations, HACS deploy, project standards/refactors) live in `docs/workflows/`; playbooks in `docs/playbooks/`.

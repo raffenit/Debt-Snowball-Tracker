@@ -1,0 +1,11 @@
+{
+  "mutate": ["src/core/**/*.js"],
+  "testRunner": "vitest",
+  "mutators": {
+    "@default": true
+  },
+  "thresholds": {
+    "high": 80,
+    "low": 60
+  }
+}

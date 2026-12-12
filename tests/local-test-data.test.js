@@ -1,4 +1,4 @@
-import { describe, test } from 'node:test';
+import { describe, test } from 'vitest';
 import assert from 'node:assert/strict';
 import { buildLocalTestData } from './fixtures/local-test-data.js';
 import { sanitizeData, countRepairs } from '../src/core/health.js';
