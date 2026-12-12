@@ -87,6 +87,7 @@ destructive and users may change their mind. Undo restores both the balance
 and the original `minPayOverride` state.
 
 **Cash flow visibility (v2.8.8/v2.8.9 fixes):**
+
 - **v2.8.8**: Debts with `minPayOverride` are included in the cash flow schedule
   even if their balance is 0. Without this, paid-off debts were filtered out
   entirely and the payment didn't appear in cash flow.
@@ -96,6 +97,7 @@ and the original `minPayOverride` state.
   amount and deducts from the running balance.
 
 The fixes apply to:
+
 - `render-payment.js` schedule generation and payment amount calculation
 - `render-modals.js` snowball extra calculation
 - `rollover.js` month rollover calculations
