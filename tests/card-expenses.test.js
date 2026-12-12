@@ -8,7 +8,7 @@
 //
 // Run with: node --test tests/card-expenses.test.js
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert/strict';
 import {
     findBudgetForCost,

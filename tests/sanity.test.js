@@ -2,7 +2,7 @@
 // to the actual bug signatures we've hit (duplicated biweekly income above
 // all) and confirm clean states produce zero noise.
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert';
 import { checkDataSanity } from '../src/core/sanity.js';
 import { calculateMonthRollover } from '../src/core/rollover.js';

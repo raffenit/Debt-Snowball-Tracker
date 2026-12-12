@@ -1,5 +1,5 @@
 // Tests for the build system and modular architecture
-// Run with: node --test tests/build.test.js
+// Run with: npm run test:build (vitest)
 //
 // These tests enforce the contract between src/app/ modules and dist output.
 // They verify:
@@ -8,7 +8,7 @@
 //   3. The output file is syntactically valid JavaScript
 //   4. Key functions from each module appear in the bundle
 
-import { test, describe, before } from 'node:test';
+import { test, describe, beforeAll } from 'vitest';
 import assert from 'node:assert/strict';
 import fs from 'fs';
 import path from 'path';
@@ -67,7 +67,7 @@ describe('Build System', () => {
 
 describe('Dist Output Validation', () => {
 
-    before(() => {
+    beforeAll(() => {
         distContent = fs.readFileSync(DIST_FILE, 'utf-8');
     });
 

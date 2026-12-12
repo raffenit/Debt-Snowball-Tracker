@@ -1,7 +1,7 @@
 // Budget helpers — archive-aware view selection, monthly limits, and the
 // expense→bill conversion consumer.
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert';
 import { budgetsForView, budgetAmountForMonth, consumeConvertedExpense, reorderBudgets } from '../src/core/budgets.js';
 

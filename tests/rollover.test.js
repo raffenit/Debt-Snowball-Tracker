@@ -3,7 +3,7 @@
 //
 // Run with: node --test tests/rollover.test.js
 
-import { test, describe } from 'node:test';
+import { test, describe } from 'vitest';
 import assert from 'node:assert/strict';
 import { calculateMonthRollover } from './helpers.js';
 

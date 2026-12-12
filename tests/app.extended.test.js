@@ -13,7 +13,7 @@
 //
 // Run with: node --test tests/app.extended.test.js
 
-import { test, describe, beforeEach } from 'node:test';
+import { test, describe, beforeEach } from 'vitest';
 import assert from 'node:assert/strict';
 import {
     formatMoney,

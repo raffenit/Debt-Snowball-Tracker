@@ -1,10 +1,10 @@
 // Unit tests for pure logic functions (src/ modules)
-// Run with: node --test tests/app.test.js
+// Run with: npm test (vitest run)
 //
 // Tests simulation engine and utility functions from src/core/ — UI-independent
-// Uses Node 22's built-in test runner (node:test) and assert — no npm deps.
+// Uses vitest test runner with node:assert/strict assertions.
 
-import { test, describe, beforeEach } from 'node:test';
+import { test, describe, beforeEach } from 'vitest';
 import assert from 'node:assert/strict';
 import {
     formatOrdinal,

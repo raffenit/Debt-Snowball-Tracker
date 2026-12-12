@@ -4,7 +4,7 @@
 //
 // Run with: node --test tests/date-utils.test.js
 
-import { test, describe, beforeEach } from 'node:test';
+import { test, describe, beforeEach } from 'vitest';
 import assert from 'node:assert/strict';
 import {
     currentMonthKey,
